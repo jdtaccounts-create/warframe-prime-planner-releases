@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "sha256": "1ea5440e26059c64ce2a90a818d783d81823dbf3debb575e586a5c58017405a1",
+  "source_versions": {
+    "public_export_index_en_sha256": "3048ee6f0f2fdc7529565d28b81495bc0f78de18a75421c62def3da1b91f4047",
+    "public_export_index_fr_sha256": "aed2454975a3e0133372b47928cf38d2ec5a8cd6ee50104628a82dc06458fe77",
+    "export_files": {
+      "ExportWarframes_en.json": "ExportWarframes_en.json!00_-o+iVPTB1PNWoj1nuo00qw",
+      "ExportWeapons_en.json": "ExportWeapons_en.json!00_m--JDprMmNiS9CcH+ppE4Q",
+      "ExportSentinels_en.json": "ExportSentinels_en.json!00_lX0FdkN24SxKllXH9ZY1mw",
+      "ExportResources_en.json": "ExportResources_en.json!00_PLmxXG9rb93wqadSCPP-RA",
+      "ExportRecipes_en.json": "ExportRecipes_en.json!00_IjkQrzzS88rNZeJpH6sHrQ",
+      "ExportRelicArcane_en.json": "ExportRelicArcane_en.json!00_UMYieebNK6lxvGmDgZTkHw",
+      "ExportManifest.json": "ExportManifest.json!00_tEKZOitYpQs9Zf9-CMIuxg",
+      "ExportWarframes_fr.json": "ExportWarframes_fr.json!00_hwsdLa5l5vfxNrc2C6sA5Q",
+      "ExportWeapons_fr.json": "ExportWeapons_fr.json!00_48ISCpGKN4wvdmm5qGmN8A",
+      "ExportSentinels_fr.json": "ExportSentinels_fr.json!00_R8n1EuoBjfGkqRT0XWBBlw",
+      "ExportResources_fr.json": "ExportResources_fr.json!00_-XoYtx65APoJRNJCr2CfTg",
+      "ExportRelicArcane_fr.json": "ExportRelicArcane_fr.json!00_PgPm-RqAwfI-P6y0xrUKPg"
+    },
+    "drop_tables_url": "https://www.warframe.com/droptables",
+    "drop_tables_sha256": "22d20f96e294b18b761f6f84d0fca21d6dd8737e0b440898235b9c34d0c09918"
+  }
+}
