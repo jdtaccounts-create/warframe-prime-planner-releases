@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "sha256": "1ea5440e26059c64ce2a90a818d783d81823dbf3debb575e586a5c58017405a1",
+  "sha256": "21ad02960a048141fb1d0f0ef4b7ee05af2496f4e509a497d1dfb18956389731",
   "source_versions": {
     "public_export_index_en_sha256": "3048ee6f0f2fdc7529565d28b81495bc0f78de18a75421c62def3da1b91f4047",
     "public_export_index_fr_sha256": "aed2454975a3e0133372b47928cf38d2ec5a8cd6ee50104628a82dc06458fe77",
@@ -19,6 +19,7 @@
       "ExportRelicArcane_fr.json": "ExportRelicArcane_fr.json!00_PgPm-RqAwfI-P6y0xrUKPg"
     },
     "drop_tables_url": "https://www.warframe.com/droptables",
-    "drop_tables_sha256": "22d20f96e294b18b761f6f84d0fca21d6dd8737e0b440898235b9c34d0c09918"
+    "drop_tables_sha256": "22d20f96e294b18b761f6f84d0fca21d6dd8737e0b440898235b9c34d0c09918",
+    "prime_access_url": "https://www.warframe.com/en/shop/prime/access"
   }
 }
